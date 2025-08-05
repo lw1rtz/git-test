@@ -1,28 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" type="text/css" href="css/main copy.css" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | QR code component</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <title>Frontend Mentor | QR code component</title>
+  </head>
+  <body>
+    <div id="left">
+      <div id="badge"><img id="logo" src="images/logo.png" /></div>
+      <h1>QR code component</h1>
+      <p>
+        This is a Figma design file for a Frontend Mentor challenge. Figma is a
+        design tool professional teams use to collaborate on projects. Need help
+        using Figma?
+        <a
+          href="https://www.frontendmentor.io/articles/figma-for-developers-how-to-work-with-a-design-file-m6CZKZ1rC1"
+          target="_blank"
+          >Read our Figma for developers article</a
+        >
+      </p>
 
-  Improve your front-end skills by building projects
+      <div id="blue-rectangle">
+        <div id="border-rectangle">
+          <div id="black-rectangle">
+            <img src="design/desktop-design.jpg" />
+          </div>
+        </div>
+      </div>
+    </div>
 
-  Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
-  
-  <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
-</body>
+    <div id="right">
+      <div id="icons"></div>
+
+      <div class="container">
+        <img src="images/majesticons_atom-2.png" />
+        <div>
+          <h2>Design System ➔</h2>
+          <p>
+            The design system contains all the information for reusable
+            components and styles. It shows colors, typography styles, and
+            components, including various component states if they're
+            interactive.
+          </p>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="container">
+        <img src="images/mingcute_layout-8-fill.png" />
+        <div>
+          <h2>Designs ➔</h2>
+          <p>
+            The high-fidelity designs help you build responsive, accessible
+            projects. Aim for precision rather than pixel-perfect replicas. For
+            guidance, see Josh Comeau's "<a
+              href="https://www.joshwcomeau.com/css/pixel-perfection/"
+              >the Pixel-Perfect Dream</a
+            >."
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
